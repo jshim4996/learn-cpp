@@ -124,20 +124,6 @@ chapters/
 - [ ] 키워드와 리터럴
 - [ ] 표현식과 연산자
 
-### Chapter 03. 포인터와 메모리 구조
-> **doc**: `chapters/chapter03/chapter03.md`
-> **examples**: `chapters/chapter03/examples/`
-> - `PointerBasic.cpp` - 포인터 기초
-> - `MemoryLayout.cpp` - 메모리 구조
-> - `Functions.cpp` - 함수
-> - `Structs.cpp` - 구조체
-> - `Reference.cpp` - 레퍼런스 변수
-
-- [ ] 포인터와 메모리
-- [ ] 함수와 구조체
-- [ ] 정적 변수와 상수 변수
-- [ ] 레퍼런스 변수
-
 ### Chapter 04. 실행 흐름 제어
 > **doc**: `chapters/chapter04/chapter04.md`
 > **examples**: `chapters/chapter04/examples/`
@@ -149,14 +135,25 @@ chapters/
 - [ ] 반복문으로 흐름 제어
 - [ ] 표현식과 구문의 차이
 
-### Chapter 05. 예외 처리하기
-> **doc**: `chapters/chapter05/chapter05.md`
-> **examples**: `chapters/chapter05/examples/`
-> - `TryCatch.cpp` - try-catch 구문
-> - `ThrowException.cpp` - 예외 던지기
+### Chapter 03. 함수와 구조체
+> **doc**: `chapters/chapter03/chapter03.md`
+> **examples**: `chapters/chapter03/examples/`
+> - `Functions.cpp` - 함수
+> - `Structs.cpp` - 구조체
 
-- [ ] 예외 처리 구문
-- [ ] 예외 처리 생략과 실패 대응
+- [ ] 함수 기본
+- [ ] 구조체
+
+### Chapter 03. 포인터와 메모리
+> **doc**: `chapters/chapter03/chapter03.md`
+> **examples**: `chapters/chapter03/examples/`
+> - `PointerBasic.cpp` - 포인터 기초
+> - `MemoryLayout.cpp` - 메모리 구조
+> - `Reference.cpp` - 레퍼런스 변수
+
+- [ ] 포인터와 메모리
+- [ ] 정적 변수와 상수 변수
+- [ ] 레퍼런스 변수
 
 ---
 
@@ -224,6 +221,15 @@ chapters/
 - [ ] 함수 템플릿
 - [ ] 클래스 템플릿
 
+### Chapter 05. 예외 처리하기
+> **doc**: `chapters/chapter05/chapter05.md`
+> **examples**: `chapters/chapter05/examples/`
+> - `TryCatch.cpp` - try-catch 구문
+> - `ThrowException.cpp` - 예외 던지기
+
+- [ ] 예외 처리 구문
+- [ ] 예외 처리 생략과 실패 대응
+
 ---
 
 ## STEP 3. 라이브러리 활용
@@ -274,7 +280,6 @@ chapters/
 
 - [ ] 형식 연역, 열거형, 수학 상수, 널 포인터, 2진수 표현
 - [ ] 상수 지정자 constexpr
-- [ ] function 객체
 - [ ] 스마트 포인터
 
 ### Chapter 15. 새로운 구문 1
@@ -288,6 +293,7 @@ chapters/
 - [ ] 범위 기반 for 문
 - [ ] 제어문의 초기화 구문
 - [ ] 람다 표현식
+- [ ] function 객체
 
 ### Chapter 16. 새로운 구문 2
 > **doc**: `chapters/chapter16/chapter16.md`
